@@ -5,12 +5,24 @@ artifacts:
   agentic-access/amazon-direct-connect-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-direct-connect-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/amazon-direct-connect-authentication.yml:
     method: derived
     evidence: declared in the artifact
   capabilities/amazon-direct-connect-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  cli/amazon-direct-connect-cli.yml:
+    method: searched
+    evidence: declared in the artifact
   ? collections/amazon-direct-connect-x-amz-target-overtureservice-acceptdirectconnectgatewayassociationproposal-api.opencollection.json
   : method: unknown
     evidence: no authorship recorded
@@ -389,6 +401,27 @@ artifacts:
   ? collections/amazon-direct-connect-x-amz-target-overtureservice-updatevirtualinterfaceattributes-api.postman_collection.json
   : method: unknown
     evidence: no authorship recorded
+  compliance/amazon-direct-connect-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-direct-connect-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-direct-connect-conventions.yml:
+    method: derived
+    evidence: declared in the artifact
+  data-model/amazon-direct-connect-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-direct-connect-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
+  errors/amazon-direct-connect-error-codes.yml:
+    method: searched
+    evidence: declared in the artifact
+  errors/amazon-direct-connect-problem-types.yml:
+    method: derived
+    evidence: declared in the artifact
   examples/amazon-direct-connect-associated-gateway-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -452,6 +485,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-direct-connect-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -461,16 +497,34 @@ artifacts:
   json-ld/amazon-direct-connect-context.jsonld:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-direct-connect-allocate-connection-on-interconnect-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-direct-connect-allocate-hosted-connection-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-direct-connect-associated-gateway-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-direct-connect-bgp-peer-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-direct-connect-confirm-private-virtual-interface-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-direct-connect-confirm-public-virtual-interface-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-direct-connect-connection-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-direct-connect-create-resiliency-group-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-direct-connect-customer-agreement-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-direct-connect-delete-resiliency-group-request-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-direct-connect-direct-connect-gateway-association-schema.json:
@@ -482,10 +536,19 @@ artifacts:
   json-schema/amazon-direct-connect-direct-connect-gateway-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-direct-connect-get-resiliency-group-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-direct-connect-interconnect-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-direct-connect-lag-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-direct-connect-list-resiliency-groups-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-direct-connect-list-resiliency-groups-result-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-direct-connect-location-schema.json:
@@ -507,6 +570,9 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-direct-connect-tag-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-direct-connect-update-resiliency-group-request-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-direct-connect-virtual-gateway-schema.json:
@@ -578,7 +644,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -647,10 +713,21 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  openapi/_original/amazon-direct-connect-openapi.yaml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  lifecycle/amazon-direct-connect-lifecycle.yml:
+    method: derived
+    evidence: declared in the artifact
+  llms/amazon-direct-connect-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-direct-connect-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-direct-connect-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/amazon-direct-connect-aws-direct-connect-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
@@ -660,6 +737,12 @@ artifacts:
   openapi/amazon-direct-connect-resiliency-group-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  packages/amazon-direct-connect-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/amazon-direct-connect-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-direct-connect-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -852,10 +935,16 @@ artifacts:
   postman/amazon-direct-connect-x-amz-target-overtureservice-updatevirtualinterfaceattributes-api.postman_collection.json:
     method: unknown
     evidence: no authorship recorded
+  privacy/amazon-direct-connect-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/amazon-direct-connect-rate-limits.yml:
-    method: generated
+    method: searched
     evidence: declared in the artifact
   rules/amazon-direct-connect-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-direct-connect-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-direct-connect-spectral-rules.yml:
@@ -874,8 +963,27 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   smithy/direct-connect-2012-10-25.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/direct-connect/service/2012-10-25/direct-connect-2012-10-25.json
+      (sha256 019d7c532133, fetched 2026-11-11T21:08:26+00:00)
+  terms/amazon-direct-connect-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-direct-connect-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-direct-connect-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-direct-connect-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-direct-connect-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-direct-connect-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-direct-connect-well-known.yml:
     method: unknown
     evidence: no authorship recorded

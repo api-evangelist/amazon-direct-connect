@@ -1,8 +1,10 @@
 name: Amazon Direct Connect
-description: AWS Direct Connect links your internal network to an AWS Direct Connect location over a standard Ethernet fiber-optic
-  cable. With this connection, you can create virtual interfaces directly to public AWS services or to Amazon VPC, bypassing
-  internet service providers in your network path. An AWS Direct Connect location provides access to AWS in the region with
-  which it is associated, providing reduced network costs, increased bandwidth throughput, and a more consistent network experience.
+
+description: AWS Direct Connect links your internal network to an AWS Direct Connect location over a standard Ethernet fiber-optic cable. With
+  this connection, you can create virtual interfaces directly to public AWS services or to Amazon VPC, bypassing internet service providers in
+  your network path. An AWS Direct Connect location provides access to AWS in the region with which it is associated, providing reduced network
+  costs, increased bandwidth throughput, and a more consistent network experience.
+
 deliveryModel:
   model: saas
   open_source: false
@@ -15,7 +17,9 @@ deliveryModel:
   - pricing
   generated: '2026-08-28'
   method: derived
+
 specificationVersion: '0.23'
+
 accessModel:
   pricing: freemium
   onboarding: self-serve
@@ -26,81 +30,91 @@ accessModel:
   gated_source:
   - onboarding
   label: Freemium · Self-serve signup
-  confidence: medium
+  confidence: high
   source:
   - plans
   - authentication
+  - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png
+
 url: https://aws.amazon.com/directconnect/
+
 created: '2024-01-15'
+
 modified: '2026-05-19'
-apis:
-- aid: amazon-direct-connect:amazon-direct-connect-aws-direct-connect-api
-  name: Amazon Direct Connect AWS Direct Connect API
-  description: >-
-    The AWS Direct Connect API from Amazon Direct Connect — 63 operation(s) for aws direct connect.
-  humanURL: https://aws.amazon.com/directconnect/
-  baseURL: https://directconnect.amazonaws.com
-  tags:
-  - AWS Direct Connect
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-direct-connect-aws-direct-connect-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/directconnect/latest/APIReference/
-  - type: Pricing
-    url: https://aws.amazon.com/directconnect/pricing/
-  - type: GettingStarted
-    url: https://aws.amazon.com/directconnect/getting-started/
-  - type: FAQ
-    url: https://aws.amazon.com/directconnect/faqs/
-  - type: JSONSchema
-    url: json-schema/amazon-direct-connect-connection-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-direct-connect-virtual-interface-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-direct-connect-direct-connect-gateway-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-direct-connect-lag-schema.json
-  - type: JSONStructure
-    url: json-structure/amazon-direct-connect-connection-structure.json
-  - type: JSONStructure
-    url: json-structure/amazon-direct-connect-virtual-interface-structure.json
-  - type: JSONLD
-    url: json-ld/amazon-direct-connect-context.jsonld
-  - type: Examples
-    url: examples/amazon-direct-connect-connection-example.json
-  - type: Examples
-    url: examples/amazon-direct-connect-virtual-interface-example.json
-  - type: Examples
-    url: examples/amazon-direct-connect-lag-example.json
-- aid: amazon-direct-connect:amazon-direct-connect-operations-api
-  name: Amazon Direct Connect Direct Connect Operations API
-  description: >-
-    The Direct Connect Operations API from Amazon Direct Connect — 5 operation(s) for direct connect operations.
-  humanURL: https://aws.amazon.com/directconnect/
-  baseURL: https://directconnect.amazonaws.com
-  tags:
-  - Direct Connect Operations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-direct-connect-operations-api-openapi.yml
-- aid: amazon-direct-connect:amazon-direct-connect-resiliency-group-api
-  name: Amazon Direct Connect Direct Connect Resiliency Group API
-  description: >-
-    The Direct Connect Resiliency Group API from Amazon Direct Connect — 5 operation(s) for direct connect
-    resiliency group.
-  humanURL: https://aws.amazon.com/directconnect/
-  baseURL: https://directconnect.amazonaws.com
-  tags:
-  - Direct Connect Resiliency Group
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-direct-connect-resiliency-group-api-openapi.yml
+
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+  url: https://apievangelist.com
+
+tags:
+- Amazon Web Services
+- Dedicated Connection
+- Direct Connect
+- Hybrid Cloud
+- Networking
+tags_raw:
+- AWS
+- Dedicated Connection
+- Direct Connect
+- Hybrid Cloud
+- Networking
+
 common:
+- type: Sandbox
+  url: https://console.aws.amazon.com/console/home/?nc2=h_si&src=header-signin
+- type: Spectral
+  url: rules/amazon-direct-connect-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-direct-connect-rules.yml
+- type: Spectral
+  url: rules/amazon-direct-connect-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-direct-connect-vocabulary.yml
+- type: DataModel
+  url: data-model/amazon-direct-connect-data-model.yml
+- type: CLI
+  url: cli/amazon-direct-connect-cli.yml
+- type: Idempotency
+  url: conventions/amazon-direct-connect-conventions.yml
+- type: Conventions
+  url: conventions/amazon-direct-connect-conventions.yml
+- type: Compliance
+  url: https://aws.amazon.com/compliance/
+- type: Deprecation
+  url: lifecycle/amazon-direct-connect-lifecycle.yml
+- type: Lifecycle
+  url: lifecycle/amazon-direct-connect-lifecycle.yml
+- type: ErrorCatalog
+  url: errors/amazon-direct-connect-error-codes.yml
+- type: ErrorCatalog
+  url: errors/amazon-direct-connect-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-direct-connect-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-direct-connect-llms.txt
+- type: SecurityTxt
+  url: well-known/amazon-direct-connect-security.txt
+- type: WellKnown
+  url: well-known/amazon-direct-connect-well-known.yml
+- type: Hosts
+  url: hosts/amazon-direct-connect-hosts.yml
+- type: Vendors
+  url: vendors/amazon-direct-connect-vendors.yml
+- type: SDKs
+  url: packages/amazon-direct-connect-packages.yml
+- type: Packages
+  url: packages/amazon-direct-connect-packages.yml
+- type: Security
+  url: https://aws.amazon.com/security/?nc2=h_dsc_aa_sec
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+- type: GettingStarted
+  url: https://docs.aws.amazon.com/AmazonRDS/latest/gettingstartedguide/what-is-rds
 - type: RateLimits
   url: rate-limits/amazon-direct-connect-rate-limits.yml
 - type: FinOps
@@ -140,8 +154,6 @@ common:
   url: https://aws.amazon.com/blogs/networking-and-content-delivery/
 - type: GitHubOrganization
   url: https://github.com/aws
-- type: Console
-  url: https://console.aws.amazon.com/directconnect/
 - type: Signup
   url: https://portal.aws.amazon.com/billing/signup
 - type: Login
@@ -159,8 +171,7 @@ common:
 - type: Features
   data:
   - name: Dedicated Physical Connections
-    description: Provides dedicated private connectivity with consistent bandwidth from 50 Mbps to 100 Gbps directly to AWS
-      data centers.
+    description: Provides dedicated private connectivity with consistent bandwidth from 50 Mbps to 100 Gbps directly to AWS data centers.
   - name: Private Virtual Interfaces
     description: Create private virtual interfaces for direct access to Amazon VPC without traversing the public internet.
   - name: Public Virtual Interfaces
@@ -178,19 +189,15 @@ common:
 - type: UseCases
   data:
   - name: Hybrid Cloud Connectivity
-    description: Establish private, high-bandwidth connections between on-premises data centers and AWS for consistent hybrid
-      workloads.
+    description: Establish private, high-bandwidth connections between on-premises data centers and AWS for consistent hybrid workloads.
   - name: Data Migration
-    description: Transfer large datasets to AWS efficiently using dedicated connections that offer higher throughput than
-      internet-based transfers.
+    description: Transfer large datasets to AWS efficiently using dedicated connections that offer higher throughput than internet-based transfers.
   - name: Latency-Sensitive Applications
     description: Run latency-sensitive applications that require consistent, predictable network performance to AWS services.
   - name: Compliance and Security
-    description: Meet regulatory requirements that mandate private network connections rather than internet-based access to
-      cloud resources.
+    description: Meet regulatory requirements that mandate private network connections rather than internet-based access to cloud resources.
   - name: Backup and Disaster Recovery
-    description: Create reliable backup and DR connections to AWS for on-premises infrastructure with predictable bandwidth
-      for replication.
+    description: Create reliable backup and DR connections to AWS for on-premises infrastructure with predictable bandwidth for replication.
 - type: Integrations
   data:
   - name: Amazon VPC
@@ -205,6 +212,101 @@ common:
     description: Use Direct Connect for private DNS resolution between on-premises and AWS environments.
 - type: Integrations
   url: https://aws.amazon.com/marketplace
+- type: UsageTerms
+  url: terms/amazon-direct-connect-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/amazon-direct-connect-privacy-policy.yml
+- type: Attestations
+  url: compliance/amazon-direct-connect-compliance.yml
+- type: Eligibility
+  url: eligibility/amazon-direct-connect-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/amazon-direct-connect-ai-preferences.yml
+
+apis:
+- aid: amazon-direct-connect:amazon-direct-connect-aws-direct-connect-api
+  name: Amazon Direct Connect AWS Direct Connect API
+  description: The AWS Direct Connect API from Amazon Direct Connect — 63 operation(s) for aws direct connect.
+  humanURL: https://aws.amazon.com/directconnect/
+  baseURL: https://directconnect.amazonaws.com
+  tags:
+  - AWS Direct Connect
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-direct-connect-aws-direct-connect-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/directconnect/latest/APIReference/
+  - type: Pricing
+    url: https://aws.amazon.com/directconnect/pricing/
+  - type: GettingStarted
+    url: https://aws.amazon.com/directconnect/getting-started/
+  - type: FAQ
+    url: https://aws.amazon.com/directconnect/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-direct-connect-connection-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-direct-connect-virtual-interface-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-direct-connect-direct-connect-gateway-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-direct-connect-lag-schema.json
+  - type: JSONStructure
+    url: json-structure/amazon-direct-connect-connection-structure.json
+  - type: JSONStructure
+    url: json-structure/amazon-direct-connect-virtual-interface-structure.json
+  - type: JSONLD
+    url: json-ld/amazon-direct-connect-context.jsonld
+  - type: Examples
+    url: examples/amazon-direct-connect-connection-example.json
+  - type: Examples
+    url: examples/amazon-direct-connect-virtual-interface-example.json
+  - type: Examples
+    url: examples/amazon-direct-connect-lag-example.json
+- aid: amazon-direct-connect:amazon-direct-connect-operations-api
+  name: Amazon Direct Connect Direct Connect Operations API
+  description: The Direct Connect Operations API from Amazon Direct Connect — 5 operation(s) for direct connect operations.
+  humanURL: https://aws.amazon.com/directconnect/
+  baseURL: https://directconnect.amazonaws.com
+  tags:
+  - Direct Connect Operations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-direct-connect-operations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-direct-connect-virtual-interface-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-direct-connect-connection-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-direct-connect-allocate-hosted-connection-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-direct-connect-allocate-connection-on-interconnect-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-direct-connect-confirm-private-virtual-interface-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-direct-connect-confirm-public-virtual-interface-response-schema.json
+- aid: amazon-direct-connect:amazon-direct-connect-resiliency-group-api
+  name: Amazon Direct Connect Direct Connect Resiliency Group API
+  description: The Direct Connect Resiliency Group API from Amazon Direct Connect — 5 operation(s) for direct connect resiliency group.
+  humanURL: https://aws.amazon.com/directconnect/
+  baseURL: https://directconnect.amazonaws.com
+  tags:
+  - Direct Connect Resiliency Group
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-direct-connect-resiliency-group-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-direct-connect-create-resiliency-group-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-direct-connect-update-resiliency-group-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-direct-connect-list-resiliency-groups-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-direct-connect-list-resiliency-groups-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-direct-connect-delete-resiliency-group-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-direct-connect-get-resiliency-group-request-schema.json
+
 integrations:
 - name: Sign in
 - name: Agent Mode
@@ -215,21 +317,12 @@ integrations:
 - name: Become a Channel Partner
 - name: Sell in AWS Marketplace
 - name: Manage Your Account
-maintainers:
-- FN: Kin Lane
-  email: kin@apievangelist.com
-  url: https://apievangelist.com
-tags:
-- Amazon Web Services
-- Dedicated Connection
-- Direct Connect
-- Hybrid Cloud
-- Networking
-tags_raw:
-- AWS
-- Dedicated Connection
-- Direct Connect
-- Hybrid Cloud
-- Networking
+
 x-parent: amazon-web-services
+
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 7
+  pass: local-v6
