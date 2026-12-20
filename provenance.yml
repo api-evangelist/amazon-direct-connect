@@ -504,11 +504,11 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-direct-connect-allocate-connection-on-interconnect-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-direct-connect-allocate-hosted-connection-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-direct-connect-associated-gateway-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -516,23 +516,23 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-direct-connect-confirm-private-virtual-interface-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-direct-connect-confirm-public-virtual-interface-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-direct-connect-connection-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-direct-connect-create-resiliency-group-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-direct-connect-customer-agreement-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-direct-connect-delete-resiliency-group-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-direct-connect-direct-connect-gateway-association-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -543,8 +543,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-direct-connect-get-resiliency-group-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-direct-connect-interconnect-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -552,11 +552,11 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-direct-connect-list-resiliency-groups-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-direct-connect-list-resiliency-groups-result-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-direct-connect-location-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -579,8 +579,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-direct-connect-update-resiliency-group-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-direct-connect-virtual-gateway-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -653,6 +653,9 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -717,6 +720,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/amazon-direct-connect-lifecycle.yml:
